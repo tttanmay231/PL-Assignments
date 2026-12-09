@@ -1,0 +1,11 @@
+#include <stdio.h>
+int main()
+{
+int x = 25;
+void *ptr = &x;
+printf("Value using void pointer: %d\n", *(int *)ptr);
+return 0;
+}
+
+/*Output:
+Value using void pointer: 25*/
