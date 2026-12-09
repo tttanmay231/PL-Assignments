@@ -1,0 +1,19 @@
+#include <stdio.h>
+void sum()
+{
+int x, y;
+printf("Enter x and y\n");
+scanf("%d %d", &x, &y);
+printf("Sum of %d and %d is: %d", x, y, x + y);
+}
+// Driver code
+int main()
+{
+// function call
+sum();
+return 0;
+}
+
+/*Output –
+Enter x and y
+Sum of -135372864 and 32767 is: -13534009*/
